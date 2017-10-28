@@ -1,9 +1,9 @@
 Welcome to the OpenCPN wiki!
 
-All about OpenCPN: http://opencpn.org/ocpn/
+All about OpenCPN: https://opencpn.org
 
 Forum and discussion: http://www.cruisersforum.com/forums/f134/
 
-Bug tracker: http://www.willkamp.com/opencpn/flyspray/
+Bug tracker: https://opencpn.org/flyspray/
 
-OpenCPN Plugins: http://opencpn.org/ocpn/downloadplugins
+OpenCPN Plugins: https://opencpn.org/OpenCPN/info/downloadplugins.html
