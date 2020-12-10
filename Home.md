@@ -1,3 +1,5 @@
+This is using MarkDown
+
 Welcome to the OpenCPN wiki!
 
 All about OpenCPN: https://opencpn.org
