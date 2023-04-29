@@ -13,4 +13,4 @@ If the system keeps crashing on startup and the logfile ends in a way similar to
 12:33:56.106 MESSAGE ocpn_app.cpp:1205 
 ```
 
-Open the configuration file, search for line `OpenGL=1` and change it to `OpenGL=1`
+Open the configuration file, search for line `OpenGL=1` and change it to `OpenGL=0`, save it and start OpenCPN as usually.
