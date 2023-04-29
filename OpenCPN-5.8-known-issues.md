@@ -14,3 +14,45 @@ If the system keeps crashing on startup and the logfile ends in a way similar to
 ```
 
 Open the configuration file, search for line `OpenGL=1` and change it to `OpenGL=0`, save it and start OpenCPN as usually.
+
+
+***
+## Where is my logfile?
+
+### Windows
+
+The config file is `C:\ProgramData\opencpn\opencpn.log`
+
+Beware that the `C:\ProgramData` folder is by default hidden by Windows
+
+### Linux
+
+The logfile is `~/.opencpn/opencpn.log`
+
+### Linux Flatpak
+
+The logfile is `~/.var/app/org.opencpn.OpenCPN/config/opencpn/opencpn.log`
+
+### macOS
+
+The logfile is `<Your user's home directory>/Library/Logs/opencpn.log`
+
+## Where is my config file?
+
+### Windows
+
+The config file is `C:\ProgramData\opencpn\opencpn.ini`
+
+Beware that the `C:\ProgramData` folder is by default hidden by Windows
+
+### Linux
+
+The config file is `~/.opencpn/opencpn.conf`
+
+### Linux Flatpak
+
+The config file is `~/.var/app/org.opencpn.OpenCPN/config/opencpn/opencpn.conf`
+
+### macOS
+
+The config file is `<Your user's home directory>/Library/Preferences/opencpn/opencpn.ini`
