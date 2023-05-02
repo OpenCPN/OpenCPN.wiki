@@ -2,7 +2,7 @@
 
 ## Crash on some Windows systems with CM93 charts and OpenGL
 
-Fixed for 5.8.2, in 5.8.0 please disable OpenGL (Acclerated Graphics) if your system is affected and you require to use CM93 charts.
+Fixed in 5.8.2.
 
 ## Very early crash on systems without accelerated graphics
 
