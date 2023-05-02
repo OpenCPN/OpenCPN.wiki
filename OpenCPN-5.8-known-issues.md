@@ -15,7 +15,10 @@ If the system keeps crashing on startup and the logfile ends in a way similar to
 
 Open the configuration file, search for line `OpenGL=1`, change it to `OpenGL=0` and add line `DisableOpenGL=1` bellow, save the file and start OpenCPN as usually.
 
+Note: Even though OpenCPN will run on your system now, the lack of graphics acceleration has a huge impact on performance and makes some of the features unavailable. If possible, get the appropriate drivers for your graphic card that provide support for OpenGL and enable graphics acceleration by reversing the steps described above.
+
 ***
+
 ## Where is my logfile?
 
 ### Windows
