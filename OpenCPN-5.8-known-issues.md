@@ -15,7 +15,21 @@ If the system keeps crashing on startup and the logfile ends in a way similar to
 
 Open the configuration file, search for line `OpenGL=1`, change it to `OpenGL=0` and add line `DisableOpenGL=1` bellow, save the file and start OpenCPN as usually.
 
+In case there is no config file yet, you may try to start OpenCPN from command line using `opencpn -no_opengl`.
+
 Note: Even though OpenCPN will run on your system now, the lack of graphics acceleration has a huge impact on performance and makes some of the features unavailable. If possible, get the appropriate drivers for your graphic card that provide support for OpenGL and enable graphics acceleration by reversing the steps described above.
+
+## macOS, after upgrade from earlier versio OpenCPN crashes immediately on start
+
+Let the system generate the crash report. If it contains information about a mixup of library version `3.2.0.2.1` and other (3.1.5.0.0) in this case, like bellow
+
+```
+Thread 0 Crashed:: Dispatch queue: com.apple.main-thread
+0 libwx_osx_cocoau_core-3.2.0.2.1.dylib 0x10d2b4444 wxWindowBase::SendIdleEvents(wxIdleEvent&) + 52
+1 libwx_osx_cocoau_core-3.1.5.0.0.dylib 0x12c88abff wxWidgetImpl::CreateUserPane(wxWindow*, wxWindow*, int, wxPoint const&, wxSize const&, long, long) + 95
+```
+
+Delete OpenCPN.app and install again.
 
 ***
 
