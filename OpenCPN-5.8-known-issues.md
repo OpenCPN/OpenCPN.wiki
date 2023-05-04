@@ -19,7 +19,7 @@ In case there is no config file yet, you may try to start OpenCPN from command l
 
 Note: Even though OpenCPN will run on your system now, the lack of graphics acceleration has a huge impact on performance and makes some of the features unavailable. If possible, get the appropriate drivers for your graphic card that provide support for OpenGL and enable graphics acceleration by reversing the steps described above.
 
-## macOS, after upgrade from earlier versio OpenCPN crashes immediately on start
+## macOS, after upgrade from earlier version OpenCPN crashes immediately on start
 
 Let the system generate the crash report. If it contains information about a mixup of library version `3.2.0.2.1` and other (3.1.5.0.0) in this case, like bellow
 
