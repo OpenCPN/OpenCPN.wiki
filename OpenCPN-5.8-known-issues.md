@@ -37,6 +37,10 @@ Thread 0 Crashed:: Dispatch queue: com.apple.main-thread
 
 Delete OpenCPN.app and install again.
 
+## On Debian, o-charts plugin does not communicate with the USB dongle.
+
+Run `sudo apt-get install libusb-0.1-4` from the terminal and try again.
+
 ***
 
 ## Where is my logfile?
