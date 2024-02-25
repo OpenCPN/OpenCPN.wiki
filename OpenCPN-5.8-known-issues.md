@@ -41,6 +41,12 @@ Delete OpenCPN.app and install again.
 
 Run `sudo apt-get install libusb-0.1-4` from the terminal and try again.
 
+## On Linux, OpenCPN crashes with vector charts with OpenGL enabled
+
+Mainly observed on systems with AMD Radeon GPUs with Mesa 22.3 or newer.
+
+Start OpenCPN from the terminal with `mesa_glthread=false opencpn`
+
 ***
 
 ## Where is my logfile?
