@@ -1,7 +1,7 @@
 Welcome to the OpenCPN wiki!
 
 Website
-* [OpenCPN.org](https://opencpn.org) main website
+* [OpenCPN.org](https://opencpn.org)
 * [OpenCPN.org Plugins](https://opencpn.org/OpenCPN/info/downloadplugins.html)
 
 Forum and Discussion
