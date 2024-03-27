@@ -7,15 +7,15 @@ Website
 Forum and Discussion
 * [Cruiser's Forum](http://www.cruisersforum.com/forums/f134/)
 
-Bugs
-* [Github Issues](https://github.com/OpenCPN/OpenCPN/issues)
-* [Bug tracker](https://opencpn.org/flyspray/) 
-
 Manuals
 * [User Manual Basic](https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:manual_basic)
 * [Plugin User Manuals Guide](https://opencpn-manuals.github.io/main/opencpn-plugins/index.html)
 * [Plugin Installation](https://opencpn-manuals.github.io/main/opencpn-plugins/misc/plugin-install.html)
 * [Development Manual Guide](https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:dev_manual)
+
+Bug Reports
+* [Github Issues](https://github.com/OpenCPN/OpenCPN/issues)
+* [Bug tracker](https://opencpn.org/flyspray/) 
 
 Github Repositories
 * [OpenCPN project](https://github.com/OpenCPN)
