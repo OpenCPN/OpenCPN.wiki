@@ -1,6 +1,6 @@
 Welcome to the OpenCPN wiki!
 
-[OpenCPN.org](https://opencpn.org) main website: https://opencpn.org
+[OpenCPN.org](https://opencpn.org) main website: https://opencpn.org \\
 [OpenCPN.org Plugins](https://opencpn.org/OpenCPN/info/downloadplugins.html)
 [Cruiser's Forum](http://www.cruisersforum.com/forums/f134/) and discussion: http://www.cruisersforum.com/forums/f134/
 Report Bugs: [Github Issues](https://github.com/OpenCPN/OpenCPN/issues) and [Bug tracker](https://opencpn.org/flyspray/) <---outdated? 
