@@ -1,3 +1,6 @@
+For known issues in OpenCPN 5.10, please continue to https://github.com/OpenCPN/OpenCPN/wiki/OpenCPN-5.10-known-issues
+
+
 # Known issues in OpenCPN 5.8
 
 ## Crash on some Windows systems with CM93 charts and OpenGL
