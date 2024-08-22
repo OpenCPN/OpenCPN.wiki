@@ -1,6 +1,6 @@
 # Known issues in OpenCPN 5.10
 
-**Make sure to update all the plugins to the latest available version before upgrading to OpenCPN 5.10 **
+## Make sure to update all the plugins to the latest available version before upgrading to OpenCPN 5.10
 
 ## Crash on some Windows systems immediately after start
 
