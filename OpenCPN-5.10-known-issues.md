@@ -6,6 +6,10 @@
 
 If you have the chart object search plugin installed and did not update it to the 0.27 version before upgrade to OpenCPN 5.10, delete the file `C:\Users\<your username>\AppData\Local\objsearch_pi.dll`
 
+## OpenCPN hangs with Dutch IENC charts on a Raspberry Pi
+
+Switch to use Software OpenGL (Go to the Toolbox -> Display -> Advanced tab and click on the Options button) to avoid using the VC4 video driver.
+
 ## Where is my logfile?
 
 ### Windows
