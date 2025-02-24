@@ -4,7 +4,15 @@
 
 ## Crash on some Windows systems immediately after start
 
-If you have the chart object search plugin installed and did not update it to the 0.27 version before upgrade to OpenCPN 5.10, delete the file `C:\Users\<your username>\AppData\Local\objsearch_pi.dll`
+Check your logfile, if it ends with messages like
+```
+15:08:46.883 MESSAGE glChartCanvas.cpp:1045 OpenGL-> Renderer String: GDI Generic
+15:08:46.883 MESSAGE glChartCanvas.cpp:1054 OpenGL-> Version reported: 1.1.0
+```
+you are missing working drivers for your GPU. You need to get drivers for your graphic card either from the manufacturer of your computer or from the respective GPU vendor (Usually AMD, Nvidia or Intel)
+
+
+If you are upgrading from an earlier OpenCPN version, have the chart object search plugin installed and did not update it to the 0.27 version before upgrade to OpenCPN 5.10, delete the file `C:\Users\<your username>\AppData\Local\objsearch_pi.dll`
 
 ## OpenCPN hangs with Dutch IENC charts on a Raspberry Pi
 
